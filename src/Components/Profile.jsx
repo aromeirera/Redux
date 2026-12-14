@@ -7,7 +7,7 @@ function Profile(){
           <h1>Profile Page </h1>
           <p>Name:{user.name}</p>
           <p>Age:{user.age}</p>
-          <p>Email:{user.Email}</p>
+          <p>Email:{user.email}</p>
         </div>
     )
 }

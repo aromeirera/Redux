@@ -4,7 +4,7 @@ import './index.css'
 import App from './App.jsx'
 import { configureStore} from "@reduxjs/toolkit"
 import {Provider} from "react-redux"
-import { useReducer } from './Features/User.jsx'
+import useReducer  from './Features/User.jsx'
 const store = configureStore({
   reducer:{
     user: useReducer,
